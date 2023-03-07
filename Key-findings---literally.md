@@ -1,0 +1,3 @@
+1) the switchsd seed is contained in the prod.keys, so potentially no need to dump the mSD key from the system partition
+2) the RSA Key (decrypted) as well as the eticket_rsa_kek are in prod.keys as well, so no need for prodinfo
+3) the title keys are in title.keys, this might be able to replace the need to dump those from system too, potentially removing the need altogether for the system partition, if 1 is true.
